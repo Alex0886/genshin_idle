@@ -4,7 +4,7 @@ if (Math.random()<0.5){
 } else{
     aptitude = false;
 }
-const nbPersoTotal = 112;
+const nbPersoTotal = 124;
 
 var nbRandom = 37;//Math.floor(Math.random()*(nbPersoTotal)+1);
 var tableauGuessed = [];
