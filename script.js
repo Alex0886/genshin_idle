@@ -100,6 +100,8 @@ ajoutLigne = function(tableau, persoGuessed, cible){
         if (container.childElementCount === 6){
             validation.disabled = true;
             reset(tableau);
+            streak = 0;
+            modifStreakHTML();
         }
     };
 };
@@ -127,6 +129,7 @@ reset = function(tableau){
         tableauGuessed = [];
         btnSuivant.remove();
         inputGuess.value = '';
+        modifiable.innerHTML = '';
         remplirListeProp(tableau);
     })
 };
