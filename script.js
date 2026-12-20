@@ -6,7 +6,7 @@ if (Math.random()<0.5){
 }
 const nbPersoTotal = 124;
 
-var nbRandom = 37;//Math.floor(Math.random()*(nbPersoTotal)+1);
+var nbRandom = 40;//Math.floor(Math.random()*(nbPersoTotal)+1);
 var tableauGuessed = [];
 var streak = 0;
 var bestStreak = 0;
